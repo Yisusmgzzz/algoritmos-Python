@@ -16,10 +16,16 @@
 # *
 # */
 
-def esPrimo():
-    numero = []
-    for i in range(1, 100): numero.append(i%3)
-    return numero
+def esPrimo(number:int) -> bool:
+    if number < 2:
+        return False
 
-resultado = esPrimo()
-print(resultado)
+    for i in 2, number:
+       if number%i == 0:
+          return False
+    return True
+
+if __name__ == "__main__":
+    for i in range(1, 100):
+        if esPrimo(i):
+            print(i)
